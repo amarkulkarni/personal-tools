@@ -1,0 +1,18 @@
+<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="128" height="128" rx="24" fill="#0084e4"/>
+
+  <!-- Pencil/edit icon -->
+  <g transform="translate(32, 32)">
+    <!-- Pencil shaft -->
+    <rect x="8" y="32" width="8" height="40" rx="4" fill="white" transform="rotate(-45 12 52)"/>
+
+    <!-- Pencil tip -->
+    <polygon points="12,64 18,52 6,52" fill="white" transform="rotate(-45 12 52)"/>
+
+    <!-- Text lines (representing grammar check) -->
+    <line x1="20" y1="20" x2="40" y2="20" stroke="white" stroke-width="3" stroke-linecap="round"/>
+    <line x1="20" y1="32" x2="48" y2="32" stroke="white" stroke-width="3" stroke-linecap="round"/>
+    <line x1="20" y1="44" x2="44" y2="44" stroke="white" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

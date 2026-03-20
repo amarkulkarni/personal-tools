@@ -1,0 +1,31 @@
+# Environment variables and secrets
+.env
+.env.local
+.env*.local
+*.key
+*.pem
+
+# API keys and credentials (never commit these)
+secrets.json
+config.local.json
+
+# Browser extension storage files
+chrome-extension-data/
+*.crx
+*.pem
+
+# Build artifacts
+dist/
+build/
+*.zip
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
